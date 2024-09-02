@@ -48,11 +48,11 @@ Yes, as long as the descripions are formatted with [Markdown](http://en.wikipedi
 
 GNOME Power Manager uses the information and facilities
 provided by HAL displaying icons and handling user
-callbacks in an \*\*interactive\*\* GNOME session.
+callbacks in an **interactive** GNOME session.
 
-The following \*GUI\* programs are provided:
-\* \`gnome-power-preferences\` - set policy and change preferences
-\* \`gnome-power-statistics\` - view power graphs and device history
+The following *GUI* programs are provided:
+* `gnome-power-preferences` - set policy and change preferences
+* `gnome-power-statistics` - view power graphs and device history
 
 This would be rendered by a text program as:
 
@@ -60,8 +60,8 @@ GNOME Power Manager uses the information and facilities provided by HAL
 displaying icons and handling user callbacks in an interactive GNOME session.
 
 The following GUI programs are provided:
-\* gnome-power-preferences - set policy and change preferences
-\* gnome-power-statistics - view power graphs and device history
+* `gnome-power-preferences` - set policy and change preferences
+* `gnome-power-statistics` - view power graphs and device history
 
 A GUI front-end would format the text like this:
 
@@ -111,8 +111,8 @@ The session helper is implemented in `gpk-update-icon` on GNOME, and is also ava
 
 Compile with:
 
-gcc -o session -Wall session.c \`pkg-config --cflags --libs gio-2.0\`
-gcc -o system -Wall system.c \`pkg-config --cflags --libs packagekit-glib\`
+gcc -o session -Wall session.c `pkg-config --cflags --libs gio-2.0`
+gcc -o system -Wall system.c `pkg-config --cflags --libs packagekit-glib`
 
 * * *
 
