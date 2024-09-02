@@ -111,9 +111,10 @@ The session helper is implemented in `gpk-update-icon` on GNOME, and is also ava
 
 Compile with:
 
+```
 gcc -o session -Wall session.c `pkg-config --cflags --libs gio-2.0`
 gcc -o system -Wall system.c `pkg-config --cflags --libs packagekit-glib`
-
+```
 * * *
 
 ### How do I use PackageKit in my application?
